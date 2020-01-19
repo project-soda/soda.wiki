@@ -1,4 +1,4 @@
 # Meeting Notes
 
-- [20200119](meetings/20200119)
+- [20200119](https://github.com/daclouds/soda/wiki/20200119)
 
